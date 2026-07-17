@@ -1,0 +1,18 @@
+﻿ProjectID,System Name,Department,Project Lead,BPO,Release Date,Project End Date,Status,Percent Complete,Validation Phase,Risks Issues Dependencies,CC Task Due
+1,Laser Particle Counter Deployment,Quality Control,A. Johnson,Business Owner 01,2026-09-20,2026-09-20,On Track,0.35,Planning,Risk: None identified; Issues: None; Dependencies: None,2026-09-20
+2,Laboratory Equipment Relocation Program,Quality Control,B. Carter,Business Owner 02,2026-08-04,2026-08-11,At Risk,0.55,Authoring,Risk: Schedule compression; Issues: Review cycle is behind plan; Dependencies: Reviewer availability,2026-07-31
+3,Flow Cytometer Method Expansion,Quality Control,C. Lewis,Business Owner 03,2026-08-22,2026-08-27,On Track,0.72,Execution,Risk: None identified; Issues: None; Dependencies: None,2026-08-14
+4,Flow Cytometer Requalification,Quality Control,D. Robinson,Business Owner 04,2026-08-08,2026-08-08,At Risk,0.64,Execution,Risk: Schedule compression; Issues: Review cycle is behind plan; Dependencies: Reviewer availability,2026-08-02
+5,Legacy Cytometer Retirement,Quality Control,E. Walker,Business Owner 05,2026-07-29,2026-07-29,On Track,0.92,Closeout,Risk: None identified; Issues: None; Dependencies: None,2026-07-17
+6,Real-Time PCR Deployment - North Lab,Quality Control,F. Hall,Business Owner 06,2026-07-24,2026-07-24,On Track,0.96,Closeout,Risk: None identified; Issues: None; Dependencies: None,2026-07-22
+7,Real-Time PCR Platform Upgrade,Quality Control,G. Allen,Business Owner 07,2026-08-31,2026-09-14,Hold,0.58,Execution,Risk: Critical material availability; Issues: Execution paused; Dependencies: Business decision and material release,2026-08-24
+8,Flow Cytometer Phase 1 Validation,Quality Control,H. Young,Business Owner 08,2026-08-14,2026-08-17,On Track,0.48,Authoring,Risk: None identified; Issues: None; Dependencies: None,2026-08-04
+9,Legacy Flow Cytometer Retirement,Quality Control,I. King,Business Owner 09,2026-10-15,2026-10-15,On Track,0.2,Planning,Risk: None identified; Issues: None; Dependencies: None,2026-09-25
+10,Filter Integrity Tester Network Migration,Manufacturing Operations,J. Wright,Business Owner 10,2026-11-14,2026-11-14,On Track,0.67,Execution,Risk: None identified; Issues: None; Dependencies: None,2026-11-07
+11,Cell Counter Backup Modernization,Manufacturing Operations,K. Scott,Business Owner 11,2026-08-01,2026-08-08,On Track,0.88,Closeout,Risk: None identified; Issues: None; Dependencies: None,2026-07-27
+12,Automated Flow Cytometer Validation,Manufacturing Operations,L. Green,Business Owner 12,2026-09-10,2026-09-22,At Risk,0.61,Execution,Risk: Schedule compression; Issues: Review cycle is behind plan; Dependencies: Reviewer availability,2026-08-31
+13,Real-Time PCR Deployment - South Lab,Quality Control,M. Baker,Business Owner 13,2026-09-30,2026-10-10,On Track,0.42,Authoring,Risk: None identified; Issues: None; Dependencies: None,2026-09-22
+14,Cell Counter Matrix Upgrade,Quality Control,N. Adams,Business Owner 14,2026-12-14,2026-12-14,On Track,0.15,Planning,Risk: None identified; Issues: None; Dependencies: None,2026-11-30
+15,Multimode Plate Reader Validation,Quality Control,O. Nelson,Business Owner 15,2026-11-04,2026-11-04,On Track,0.1,Planning,Risk: None identified; Issues: None; Dependencies: None,2026-10-21
+16,Automated Immunoassay Platform,Quality Control,P. Hill,Business Owner 16,2026-10-20,2026-10-20,On Track,0.3,Authoring,Risk: None identified; Issues: None; Dependencies: None,2026-10-10
+17,Environmental Monitoring Software Upgrade,IT Quality,Q. Campbell,Business Owner 17,2026-08-26,2026-08-31,At Risk,0.7,Execution,Risk: Schedule compression; Issues: Review cycle is behind plan; Dependencies: Reviewer availability,2026-08-20

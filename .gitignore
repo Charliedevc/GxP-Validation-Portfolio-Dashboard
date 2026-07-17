@@ -1,0 +1,16 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Office temporary files
+~$*
+*.tmp
+*.bak
+
+# Original internal working files — never publish
+ECQ CSV Delivery Status Dashboard.pbix
+ECQ CSV Delivery Status Dashboard - Power BI Source.xlsx
+
+# Power BI local artifacts
+*.pbix.autosave
+*.pbi/cache.abf

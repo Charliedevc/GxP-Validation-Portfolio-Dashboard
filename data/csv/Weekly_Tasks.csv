@@ -1,0 +1,88 @@
+﻿ProjectID,TaskName,TaskType,Task Date,AssignedTo,WeekOf
+1,Confirm project scope and stakeholders,Recently Completed,2026-07-10,A. Johnson,2026-07-17
+1,Route validation plan for review,Upcoming,2026-07-14,A. Johnson,2026-07-17
+1,Draft user requirements,Upcoming,2026-07-18,A. Johnson,2026-07-17
+1,Schedule design review,Upcoming,2026-07-22,A. Johnson,2026-07-17
+2,Resolve validation plan comments,Recently Completed,2026-07-11,B. Carter,2026-07-17
+2,Route requirements for approval,Recently Completed,2026-07-15,B. Carter,2026-07-17
+2,Complete configuration specification,Upcoming,2026-07-19,B. Carter,2026-07-17
+2,Prepare test scripts,Upcoming,2026-07-23,B. Carter,2026-07-17
+2,Confirm execution resources,Upcoming,2026-07-27,B. Carter,2026-07-17
+3,Complete execution readiness review,Recently Completed,2026-07-12,C. Lewis,2026-07-17
+3,Execute installation qualification,Recently Completed,2026-07-16,C. Lewis,2026-07-17
+3,Execute operational qualification,Upcoming,2026-07-20,C. Lewis,2026-07-17
+3,Review protocol evidence,Upcoming,2026-07-24,C. Lewis,2026-07-17
+3,Resolve execution observations,Upcoming,2026-07-28,C. Lewis,2026-07-17
+3,Route performance qualification,Upcoming,2026-08-01,C. Lewis,2026-07-17
+4,Complete execution readiness review,Recently Completed,2026-07-13,D. Robinson,2026-07-17
+4,Execute installation qualification,Recently Completed,2026-07-17,D. Robinson,2026-07-17
+4,Execute operational qualification,Upcoming,2026-07-21,D. Robinson,2026-07-17
+4,Review protocol evidence,Upcoming,2026-07-25,D. Robinson,2026-07-17
+4,Resolve execution observations,Upcoming,2026-07-29,D. Robinson,2026-07-17
+4,Route performance qualification,Upcoming,2026-08-02,D. Robinson,2026-07-17
+5,Complete qualification execution,Recently Completed,2026-07-09,E. Walker,2026-07-17
+5,Approve traceability matrix,Recently Completed,2026-07-13,E. Walker,2026-07-17
+5,Draft validation summary report,Recently Completed,2026-07-17,E. Walker,2026-07-17
+5,Route summary report for approval,Upcoming,2026-07-21,E. Walker,2026-07-17
+5,Complete production readiness check,Upcoming,2026-07-25,E. Walker,2026-07-17
+6,Complete qualification execution,Recently Completed,2026-07-10,F. Hall,2026-07-17
+6,Approve traceability matrix,Recently Completed,2026-07-14,F. Hall,2026-07-17
+6,Draft validation summary report,Recently Completed,2026-07-18,F. Hall,2026-07-17
+6,Route summary report for approval,Upcoming,2026-07-22,F. Hall,2026-07-17
+6,Complete production readiness check,Upcoming,2026-07-26,F. Hall,2026-07-17
+7,Complete execution readiness review,Recently Completed,2026-07-11,G. Allen,2026-07-17
+7,Execute installation qualification,Recently Completed,2026-07-15,G. Allen,2026-07-17
+7,Execute operational qualification,Upcoming,2026-07-19,G. Allen,2026-07-17
+7,Review protocol evidence,Upcoming,2026-07-23,G. Allen,2026-07-17
+7,Resolve execution observations,Upcoming,2026-07-27,G. Allen,2026-07-17
+7,Route performance qualification,Upcoming,2026-07-31,G. Allen,2026-07-17
+8,Resolve validation plan comments,Recently Completed,2026-07-12,H. Young,2026-07-17
+8,Route requirements for approval,Recently Completed,2026-07-16,H. Young,2026-07-17
+8,Complete configuration specification,Upcoming,2026-07-20,H. Young,2026-07-17
+8,Prepare test scripts,Upcoming,2026-07-24,H. Young,2026-07-17
+8,Confirm execution resources,Upcoming,2026-07-28,H. Young,2026-07-17
+9,Confirm project scope and stakeholders,Recently Completed,2026-07-13,I. King,2026-07-17
+9,Route validation plan for review,Upcoming,2026-07-17,I. King,2026-07-17
+9,Draft user requirements,Upcoming,2026-07-21,I. King,2026-07-17
+9,Schedule design review,Upcoming,2026-07-25,I. King,2026-07-17
+10,Complete execution readiness review,Recently Completed,2026-07-09,J. Wright,2026-07-17
+10,Execute installation qualification,Recently Completed,2026-07-13,J. Wright,2026-07-17
+10,Execute operational qualification,Upcoming,2026-07-17,J. Wright,2026-07-17
+10,Review protocol evidence,Upcoming,2026-07-21,J. Wright,2026-07-17
+10,Resolve execution observations,Upcoming,2026-07-25,J. Wright,2026-07-17
+10,Route performance qualification,Upcoming,2026-07-29,J. Wright,2026-07-17
+11,Complete qualification execution,Recently Completed,2026-07-10,K. Scott,2026-07-17
+11,Approve traceability matrix,Recently Completed,2026-07-14,K. Scott,2026-07-17
+11,Draft validation summary report,Recently Completed,2026-07-18,K. Scott,2026-07-17
+11,Route summary report for approval,Upcoming,2026-07-22,K. Scott,2026-07-17
+11,Complete production readiness check,Upcoming,2026-07-26,K. Scott,2026-07-17
+12,Complete execution readiness review,Recently Completed,2026-07-11,L. Green,2026-07-17
+12,Execute installation qualification,Recently Completed,2026-07-15,L. Green,2026-07-17
+12,Execute operational qualification,Upcoming,2026-07-19,L. Green,2026-07-17
+12,Review protocol evidence,Upcoming,2026-07-23,L. Green,2026-07-17
+12,Resolve execution observations,Upcoming,2026-07-27,L. Green,2026-07-17
+12,Route performance qualification,Upcoming,2026-07-31,L. Green,2026-07-17
+13,Resolve validation plan comments,Recently Completed,2026-07-12,M. Baker,2026-07-17
+13,Route requirements for approval,Recently Completed,2026-07-16,M. Baker,2026-07-17
+13,Complete configuration specification,Upcoming,2026-07-20,M. Baker,2026-07-17
+13,Prepare test scripts,Upcoming,2026-07-24,M. Baker,2026-07-17
+13,Confirm execution resources,Upcoming,2026-07-28,M. Baker,2026-07-17
+14,Confirm project scope and stakeholders,Recently Completed,2026-07-13,N. Adams,2026-07-17
+14,Route validation plan for review,Upcoming,2026-07-17,N. Adams,2026-07-17
+14,Draft user requirements,Upcoming,2026-07-21,N. Adams,2026-07-17
+14,Schedule design review,Upcoming,2026-07-25,N. Adams,2026-07-17
+15,Confirm project scope and stakeholders,Recently Completed,2026-07-09,O. Nelson,2026-07-17
+15,Route validation plan for review,Upcoming,2026-07-13,O. Nelson,2026-07-17
+15,Draft user requirements,Upcoming,2026-07-17,O. Nelson,2026-07-17
+15,Schedule design review,Upcoming,2026-07-21,O. Nelson,2026-07-17
+16,Resolve validation plan comments,Recently Completed,2026-07-10,P. Hill,2026-07-17
+16,Route requirements for approval,Recently Completed,2026-07-14,P. Hill,2026-07-17
+16,Complete configuration specification,Upcoming,2026-07-18,P. Hill,2026-07-17
+16,Prepare test scripts,Upcoming,2026-07-22,P. Hill,2026-07-17
+16,Confirm execution resources,Upcoming,2026-07-26,P. Hill,2026-07-17
+17,Complete execution readiness review,Recently Completed,2026-07-11,Q. Campbell,2026-07-17
+17,Execute installation qualification,Recently Completed,2026-07-15,Q. Campbell,2026-07-17
+17,Execute operational qualification,Upcoming,2026-07-19,Q. Campbell,2026-07-17
+17,Review protocol evidence,Upcoming,2026-07-23,Q. Campbell,2026-07-17
+17,Resolve execution observations,Upcoming,2026-07-27,Q. Campbell,2026-07-17
+17,Route performance qualification,Upcoming,2026-07-31,Q. Campbell,2026-07-17

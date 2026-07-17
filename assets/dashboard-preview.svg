@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <rect width="1400" height="760" fill="#f5f7fb"/>
+  <rect x="0" y="0" width="1400" height="88" fill="#17365D"/>
+  <text x="48" y="55" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">GxP Validation Portfolio Dashboard</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="#d9eaf7">Illustrative Preview</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="46" y="122" width="240" height="112" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="68" y="158" font-size="16" fill="#5c6b7a">Total Projects</text>
+    <text x="68" y="208" font-size="42" font-weight="700" fill="#17365D">17</text>
+
+    <rect x="310" y="122" width="240" height="112" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="332" y="158" font-size="16" fill="#5c6b7a">On Track</text>
+    <text x="332" y="208" font-size="42" font-weight="700" fill="#17365D">12</text>
+
+    <rect x="574" y="122" width="240" height="112" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="596" y="158" font-size="16" fill="#5c6b7a">At Risk / Hold</text>
+    <text x="596" y="208" font-size="42" font-weight="700" fill="#17365D">5</text>
+
+    <rect x="838" y="122" width="240" height="112" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="860" y="158" font-size="16" fill="#5c6b7a">Deliverables</text>
+    <text x="860" y="208" font-size="42" font-weight="700" fill="#17365D">99</text>
+
+    <rect x="1102" y="122" width="252" height="112" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="1124" y="158" font-size="16" fill="#5c6b7a">Qualification Assets</text>
+    <text x="1124" y="208" font-size="42" font-weight="700" fill="#17365D">28</text>
+
+    <rect x="46" y="266" width="520" height="430" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="70" y="306" font-size="20" font-weight="700" fill="#17365D">Project Status Mix</text>
+    <circle cx="280" cy="480" r="118" fill="none" stroke="#d9eaf7" stroke-width="42"/>
+    <circle cx="280" cy="480" r="118" fill="none" stroke="#17365D" stroke-width="42" stroke-dasharray="520 221" transform="rotate(-90 280 480)"/>
+    <circle cx="280" cy="480" r="118" fill="none" stroke="#8EA9DB" stroke-width="42" stroke-dasharray="155 586" stroke-dashoffset="-520" transform="rotate(-90 280 480)"/>
+    <circle cx="280" cy="480" r="118" fill="none" stroke="#c9a227" stroke-width="42" stroke-dasharray="66 675" stroke-dashoffset="-675" transform="rotate(-90 280 480)"/>
+    <text x="245" y="472" font-size="18" fill="#5c6b7a">Portfolio</text>
+    <text x="257" y="505" font-size="30" font-weight="700" fill="#17365D">17</text>
+    <rect x="112" y="642" width="14" height="14" fill="#17365D"/><text x="136" y="654" font-size="15" fill="#465666">On Track</text>
+    <rect x="252" y="642" width="14" height="14" fill="#8EA9DB"/><text x="276" y="654" font-size="15" fill="#465666">At Risk</text>
+    <rect x="380" y="642" width="14" height="14" fill="#c9a227"/><text x="404" y="654" font-size="15" fill="#465666">Hold</text>
+
+    <rect x="590" y="266" width="764" height="430" rx="10" fill="#ffffff" stroke="#d9e1ec"/>
+    <text x="614" y="306" font-size="20" font-weight="700" fill="#17365D">Projects Needing Attention</text>
+    <rect x="614" y="330" width="716" height="44" fill="#eaf1f8"/>
+    <text x="632" y="358" font-size="15" font-weight="700" fill="#17365D">Project</text>
+    <text x="920" y="358" font-size="15" font-weight="700" fill="#17365D">Status</text>
+    <text x="1050" y="358" font-size="15" font-weight="700" fill="#17365D">Phase</text>
+    <text x="1190" y="358" font-size="15" font-weight="700" fill="#17365D">Progress</text>
+
+    <g font-size="14" fill="#465666">
+      <text x="632" y="410">Equipment Relocation Program</text><text x="920" y="410">At Risk</text><text x="1050" y="410">Authoring</text><text x="1210" y="410">55%</text>
+      <line x1="614" y1="430" x2="1330" y2="430" stroke="#e4e9f0"/>
+      <text x="632" y="470">Flow Cytometer Requalification</text><text x="920" y="470">At Risk</text><text x="1050" y="470">Execution</text><text x="1210" y="470">64%</text>
+      <line x1="614" y1="490" x2="1330" y2="490" stroke="#e4e9f0"/>
+      <text x="632" y="530">Real-Time PCR Platform Upgrade</text><text x="920" y="530">Hold</text><text x="1050" y="530">Execution</text><text x="1210" y="530">58%</text>
+      <line x1="614" y1="550" x2="1330" y2="550" stroke="#e4e9f0"/>
+      <text x="632" y="590">Automated Flow Cytometer Validation</text><text x="920" y="590">At Risk</text><text x="1050" y="590">Execution</text><text x="1210" y="590">61%</text>
+      <line x1="614" y1="610" x2="1330" y2="610" stroke="#e4e9f0"/>
+      <text x="632" y="650">Environmental Monitoring Upgrade</text><text x="920" y="650">At Risk</text><text x="1050" y="650">Execution</text><text x="1210" y="650">70%</text>
+    </g>
+  </g>
+</svg>

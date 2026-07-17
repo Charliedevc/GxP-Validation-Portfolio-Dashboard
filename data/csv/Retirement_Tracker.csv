@@ -1,0 +1,22 @@
+﻿Asset ID,Description,Change Action,Owner,Team,Assigned To,Location,Project Start Date,CA Due Date,Retirement Plan,Final PM/Cal,BMRAM,QBAS/BAS changes,Logbook,Decon,Removal,Data Backup/ Migration,Acronis Image,Document Repository Activities,Retirement Checklist,Retirement Summary Report,Days Left,Progress,Planned Status,Expected Retire Date,Retirement Date,Status
+DEMO-RET-001,Plate Washer,DEMO-CA-3001,Quality Control,Validation,B. Carter,Lab 1,2026-06-05,2026-06-24,1,1,Complete,N/A,1,1,1,1,N/A,1,1,1,-30,1,1,2026-06-17,2026-06-17,Retired
+DEMO-RET-002,Air Sampler,DEMO-CA-3002,Quality Control,Validation,C. Lewis,Lab 2,2026-05-24,2026-07-19,1,1,Complete,N/A,1,1,1,1,N/A,1,1,0.5,-5,0.92,1,2026-07-12,,Delayed
+DEMO-RET-003,Laboratory Workstation,DEMO-CA-3003,Manufacturing Operations,Validation,D. Robinson,Lab 3,2026-05-12,2026-08-03,1,1,Complete,N/A,1,1,1,1,1,0.5,0.5,0,10,0.75,0.9166666666666666,2026-07-27,,Tracking
+DEMO-RET-004,Cell Separation System,DEMO-CA-3004,Quality Control,Validation,E. Walker,Lab 4,2026-04-30,2026-08-18,1,1,In Process,1,1,1,1,0.5,N/A,0,0,0,25,0.55,0.7916666666666666,2026-08-11,,Tracking
+DEMO-RET-005,Sealer,DEMO-CA-3005,Quality Control,Validation,F. Hall,Lab 5,2026-04-18,2026-09-07,1,1,In Process,N/A,0.5,0.5,0,0,N/A,0,0,0,45,0.35,0.625,2026-08-31,,Tracking
+DEMO-RET-006,PCR Instrument,DEMO-CA-3006,Manufacturing Operations,Validation,G. Allen,Lab 6,2026-04-06,2026-10-02,1,0.5,Not Started,N/A,0,0,0,0,0,0,0,0,70,0.15,0.41666666666666663,2026-09-25,,Tracking
+DEMO-RET-007,Legacy Flow Cytometer,DEMO-CA-3007,Quality Control,Validation,H. Young,Lab 1,2026-03-25,2026-05-25,1,1,Complete,N/A,1,1,1,1,N/A,1,1,1,-60,1,1,2026-05-18,2026-05-18,Retired
+DEMO-RET-008,Plate Washer,DEMO-CA-3008,Quality Control,Validation,I. King,Lab 2,2026-03-13,2026-06-24,1,1,Complete,1,1,1,1,1,N/A,1,1,1,-30,1,1,2026-06-17,2026-06-17,Retired
+DEMO-RET-009,Air Sampler,DEMO-CA-3009,Manufacturing Operations,Validation,J. Wright,Lab 3,2026-06-17,2026-07-19,1,1,Complete,N/A,1,1,1,1,1,1,1,0.5,-5,0.92,1,2026-07-12,,Delayed
+DEMO-RET-010,Laboratory Workstation,DEMO-CA-3010,Quality Control,Validation,K. Scott,Lab 4,2026-06-05,2026-08-03,1,1,Complete,N/A,1,1,1,1,N/A,0.5,0.5,0,10,0.75,0.9166666666666666,2026-07-27,,Tracking
+DEMO-RET-011,Cell Separation System,DEMO-CA-3011,Quality Control,Validation,L. Green,Lab 5,2026-05-24,2026-08-18,1,1,In Process,N/A,1,1,1,0.5,N/A,0,0,0,25,0.55,0.7916666666666666,2026-08-11,,Tracking
+DEMO-RET-012,Sealer,DEMO-CA-3012,Manufacturing Operations,Validation,M. Baker,Lab 6,2026-05-12,2026-09-07,1,1,In Process,1,0.5,0.5,0,0,0,0,0,0,45,0.35,0.625,2026-08-31,,Tracking
+DEMO-RET-013,PCR Instrument,DEMO-CA-3013,Quality Control,Validation,N. Adams,Lab 1,2026-04-30,2026-10-02,1,0.5,Not Started,N/A,0,0,0,0,N/A,0,0,0,70,0.15,0.41666666666666663,2026-09-25,,Tracking
+DEMO-RET-014,Legacy Flow Cytometer,DEMO-CA-3014,Quality Control,Validation,O. Nelson,Lab 2,2026-04-18,2026-05-25,1,1,Complete,N/A,1,1,1,1,N/A,1,1,1,-60,1,1,2026-05-18,2026-05-18,Retired
+DEMO-RET-015,Plate Washer,DEMO-CA-3015,Manufacturing Operations,Validation,P. Hill,Lab 3,2026-04-06,2026-06-24,1,1,Complete,N/A,1,1,1,1,1,1,1,1,-30,1,1,2026-06-17,2026-06-17,Retired
+DEMO-RET-016,Air Sampler,DEMO-CA-3016,Quality Control,Validation,Q. Campbell,Lab 4,2026-03-25,2026-07-19,1,1,Complete,1,1,1,1,1,N/A,1,1,0.5,-5,0.92,1,2026-07-12,,Delayed
+DEMO-RET-017,Laboratory Workstation,DEMO-CA-3017,Quality Control,Validation,A. Johnson,Lab 5,2026-03-13,2026-08-03,1,1,Complete,N/A,1,1,1,1,N/A,0.5,0.5,0,10,0.75,0.9166666666666666,2026-07-27,,Tracking
+DEMO-RET-018,Cell Separation System,DEMO-CA-3018,Manufacturing Operations,Validation,B. Carter,Lab 6,2026-06-17,2026-08-18,1,1,In Process,N/A,1,1,1,0.5,0.5,0,0,0,25,0.55,0.7916666666666666,2026-08-11,,Tracking
+DEMO-RET-019,Sealer,DEMO-CA-3019,Quality Control,Validation,C. Lewis,Lab 1,2026-06-05,2026-09-07,1,1,In Process,N/A,0.5,0.5,0,0,N/A,0,0,0,45,0.35,0.625,2026-08-31,,Tracking
+DEMO-RET-020,PCR Instrument,DEMO-CA-3020,Quality Control,Validation,D. Robinson,Lab 2,2026-05-24,2026-10-02,1,0.5,Not Started,0.5,0,0,0,0,N/A,0,0,0,70,0.15,0.41666666666666663,2026-09-25,,Tracking
+DEMO-RET-021,Legacy Flow Cytometer,DEMO-CA-3021,Manufacturing Operations,Validation,E. Walker,Lab 3,2026-05-12,2026-05-25,1,1,Complete,N/A,1,1,1,1,1,1,1,1,-60,1,1,2026-05-18,2026-05-18,Retired
